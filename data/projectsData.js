@@ -10,7 +10,7 @@ export const projectsData = [
 	{
 		id: 1,
 		title: 'Digital Library',
-		url: 'https://github.com/Aquil777/Biblioteca-Digital',
+		url: '#',
 		category: 'Web Application',
 		img: '/images/web-project-2.jpg',
 		ProjectHeader: {
@@ -37,6 +37,7 @@ export const projectsData = [
 		],
 		ProjectInfo: {
 			ClientHeading: 'About Client',
+			GithubUrl: 'https://github.com/Aquil777/Biblioteca-Digital',
 			CompanyInfo: [
 				{
 					id: uuidv4(),
@@ -85,47 +86,14 @@ export const projectsData = [
 				{
 					id: uuidv4(),
 					details:
-						'User interface and experience play a huge role in adoption. If the UI isn’t intuitive, users might struggle to find books or manage reservations. Therefore, a good UI/UX design is essential to ensure a positive user experience.',
+						'User interface and experience play a huge role in adoption. If the UI is not intuitive, users might struggle to find books or manage reservations. Therefore, a good UI/UX design is essential to ensure a positive user experience.',
 				},
 				{
 					id: uuidv4(),
 					details:
-						'Database design and performance optimization are also critical. If the system isn’t well-structured, queries can become slow, especially as the number of books and users increases. Therefore, a well-designed database with appropriate indexes is necessary to optimize performance.',
+						'Database design and performance optimization are also critical. If the system is not well-structured, queries can become slow, especially as the number of books and users increases. Therefore, a well-designed database with appropriate indexes is necessary to optimize performance.',
 				},
 			],
-			/* SocialSharingHeading: 'Share This', */
-			// SocialSharing: [
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Twitter',
-			// 		icon: <FiTwitter />,
-			// 		url: 'https://twitter.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Instagram',
-			// 		icon: <FiInstagram />,
-			// 		url: 'https://instagram.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Facebook',
-			// 		icon: <FiFacebook />,
-			// 		url: 'https://facebook.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'LinkedIn',
-			// 		icon: <FiLinkedin />,
-			// 		url: 'https://linkedin.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Youtube',
-			// 		icon: <FiYoutube />,
-			// 		url: 'https://www.youtube.com/c/StomanStudio',
-			// 	},
-			// ],
 		},
 	},
 	{
@@ -158,6 +126,7 @@ export const projectsData = [
 		],
 		ProjectInfo: {
 			ClientHeading: 'About Client',
+			GithubUrl: null,
 			CompanyInfo: [
 				{
 					id: uuidv4(),
@@ -218,45 +187,12 @@ export const projectsData = [
 						'Errors like barcode scanner failures, incorrect product entries, or payment issues need user-friendly error messages and quick recovery options. Additionally, if the internet goes down, the POS system should still allow transactions and sync data once reconnected — ensuring uninterrupted sales.',
 				},
 			],
-			/* SocialSharingHeading: 'Share This', */
-			// SocialSharing: [
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Twitter',
-			// 		icon: <FiTwitter />,
-			// 		url: 'https://twitter.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Instagram',
-			// 		icon: <FiInstagram />,
-			// 		url: 'https://instagram.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Facebook',
-			// 		icon: <FiFacebook />,
-			// 		url: 'https://facebook.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'LinkedIn',
-			// 		icon: <FiLinkedin />,
-			// 		url: 'https://linkedin.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Youtube',
-			// 		icon: <FiYoutube />,
-			// 		url: 'https://www.youtube.com/c/StomanStudio',
-			// 	},
-			// ],
 		},
 	},
 	{
 		id: 3,
 		title: 'Spotify Clone',
-		url: 'https://github.com/Aquil777/Spotify-Clone',
+		url: '#',
 		category: 'Frontend',
 		img: '/images/spotify-clone.png',
 		ProjectHeader: {
@@ -283,6 +219,7 @@ export const projectsData = [
 		],
 		ProjectInfo: {
 			ClientHeading: 'About Client',
+			GithubUrl: 'https://github.com/Aquil777/Spotify-Clone',
 			CompanyInfo: [
 				{
 					id: uuidv4(),
@@ -293,11 +230,6 @@ export const projectsData = [
 					id: uuidv4(),
 					title: 'Services',
 					details: 'Frontend Development',
-				},
-				{
-					id: uuidv4(),
-					title: 'Website',
-					details: 'https://github.com/Aquil777/Spotify-Clone',
 				},
 				{
 					id: uuidv4(),
@@ -343,45 +275,12 @@ export const projectsData = [
 						'Combining CSS with React to create a responsive, visually appealing interface can be a balancing act. Ensuring the design adapts seamlessly to different devices while maintaining a clean layout takes practice and iteration.',
 				},
 			],
-			/* SocialSharingHeading: 'Share This', */
-			// SocialSharing: [
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Twitter',
-			// 		icon: <FiTwitter />,
-			// 		url: 'https://twitter.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Instagram',
-			// 		icon: <FiInstagram />,
-			// 		url: 'https://instagram.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Facebook',
-			// 		icon: <FiFacebook />,
-			// 		url: 'https://facebook.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'LinkedIn',
-			// 		icon: <FiLinkedin />,
-			// 		url: 'https://linkedin.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Youtube',
-			// 		icon: <FiYoutube />,
-			// 		url: 'https://www.youtube.com/c/StomanStudio',
-			// 	},
-			// ],
 		},
 	},
 	{
 		id: 4,
 		title: 'Puls3Gym',
-		url: 'https://github.com/Aquil777/PulseGym',
+		url: '#',
 		category: 'UI/UX Design/Frontend',
 		img: '/images/Puls3GymIcon.jpg',
 		ProjectHeader: {
@@ -408,6 +307,7 @@ export const projectsData = [
 		],
 		ProjectInfo: {
 			ClientHeading: 'About Client',
+			GithubUrl: 'https://github.com/Aquil777/PulseGym',
 			CompanyInfo: [
 				{
 					id: uuidv4(),
@@ -418,11 +318,6 @@ export const projectsData = [
 					id: uuidv4(),
 					title: 'Services',
 					details: 'UI Design & Frontend Development',
-				},
-				{
-					id: uuidv4(),
-					title: 'Website',
-					details: 'https://github.com/Aquil777/PulseGym',
 				},
 				{
 					id: uuidv4(),
@@ -440,7 +335,7 @@ export const projectsData = [
 						'HTML',
 						'CSS',
 						'JavaScript',
-						'Boostrap',
+						'Bootstrap',
 						'Webflow',
 					],
 				},
@@ -465,46 +360,295 @@ export const projectsData = [
 				{
 					id: uuidv4(),
 					details:
-						'Keeping the gym’s content updated (e.g., class schedules, trainer info, promotions) can be time-consuming. ',
+						'Keeping the gym content updated (e.g., class schedules, trainer info, promotions) can be time-consuming.',
 				},
 			],
-			/* SocialSharingHeading: 'Share This', */
-			// SocialSharing: [
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Twitter',
-			// 		icon: <FiTwitter />,
-			// 		url: 'https://twitter.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Instagram',
-			// 		icon: <FiInstagram />,
-			// 		url: 'https://instagram.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Facebook',
-			// 		icon: <FiFacebook />,
-			// 		url: 'https://facebook.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'LinkedIn',
-			// 		icon: <FiLinkedin />,
-			// 		url: 'https://linkedin.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Youtube',
-			// 		icon: <FiYoutube />,
-			// 		url: 'https://www.youtube.com/c/StomanStudio',
-			// 	},
-			// ],
 		},
 	},
 	{
 		id: 5,
+		title: 'Driver Drowsiness Detector',
+		url: 'https://github.com/Aquil777/Drowsiness-Detector/releases/latest',
+		category: 'Mobile Application',
+		img: '/images/drowsiness-detector.jpeg',
+		ProjectHeader: {
+			title: 'Driver Drowsiness Detector',
+			publishDate: 'May 2025',
+			tags: 'Android / AI / Computer Vision',
+		},
+		ProjectImages: [
+			{
+				id: uuidv4(),
+				title: 'Driver Drowsiness Detector',
+				img: '/images/drowsiness-detector.jpeg',
+			},
+			{
+				id: uuidv4(),
+				title: 'Driver Drowsiness Detector — Monitoring Screen',
+				img: '/images/drowsiness-monitoring.jpg',
+			},
+			{
+				id: uuidv4(),
+				title: 'Driver Drowsiness Detector — Settings Screen',
+				img: '/images/drowsiness-settings.jpg',
+			},
+		],
+		ProjectInfo: {
+			ClientHeading: 'About Project',
+			GithubUrl: 'https://github.com/Aquil777/Drowsiness-Detector',
+			CompanyInfo: [
+				{
+					id: uuidv4(),
+					title: 'Name',
+					details: 'Final Year Project (TCC)',
+				},
+				{
+					id: uuidv4(),
+					title: 'Services',
+					details: 'Android Development / Machine Learning',
+				},
+				{
+					id: uuidv4(),
+					title: 'Platform',
+					details: 'Android',
+				},
+				{
+					id: uuidv4(),
+					title: 'Phone',
+					details: '877 937 188',
+				},
+			],
+			ObjectivesHeading: 'Objective',
+			ObjectivesDetails:
+				"Build a real-time Android application capable of detecting driver fatigue using the smartphone's front camera and a custom-trained on-device AI model, alerting the driver through sound and vibration before a drowsy incident occurs.",
+			Technologies: [
+				{
+					title: 'Tools & Technologies',
+					techs: [
+						'Java',
+						'Android SDK',
+						'TensorFlow Lite',
+						'MobileNetV2',
+						'ML Kit',
+						'Python',
+						'Kaggle (GPU)',
+					],
+				},
+			],
+			ProjectDetailsHeading: 'Challenge',
+			ProjectDetails: [
+				{
+					id: uuidv4(),
+					details:
+						'Training a reliable fatigue detection model required combining two large datasets — NTHU-DDD and UTA-RLDD — totalling over 70,000 images. Balancing the classes, applying CLAHE preprocessing, and fine-tuning MobileNetV2 on a Tesla P100 GPU resulted in a model achieving 89% accuracy with 93% recall on the fatigue class.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						'The preprocessing pipeline on Android had to exactly mirror the training pipeline: grayscale conversion using BT.601 coefficients, a manual CLAHE implementation with bilinear interpolation across an 8x8 grid, and normalization to the [-1, 1] range — all without any native OpenCV support on the device.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						'Running inference at a usable frame rate while keeping the app responsive required careful concurrency design. Camera frames are captured from the PreviewView on the main thread, processed and classified on a dedicated executor, and results are posted back to the UI — with NNAPI and GPU delegate fallbacks for performance.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						"A personal calibration flow was implemented to adapt the detection threshold to each individual driver's facial features and lighting conditions. The system captures samples with open and closed eyes over 10 seconds, computes a personal threshold at their midpoint, and combines it with a dynamic ambient light offset from the device's light sensor.",
+				},
+			],
+		},
+	},
+	{
+		id: 6,
+		title: 'Restaurant Frontend',
+		url: '#',
+		category: 'Frontend',
+		img: '/images/pic1-restaurant.jpg',
+		ProjectHeader: {
+			title: 'Restaurant Frontend',
+			publishDate: 'June 2025',
+			tags: 'Frontend / UI / UX',
+		},
+		ProjectImages: [
+			{
+				id: uuidv4(),
+				title: 'Restaurant Frontend — Home Screen',
+				img: '/images/pic1-restaurant.jpg',
+			},
+			{
+				id: uuidv4(),
+				title: 'Restaurant Frontend — Menu Screen',
+				img: '/images/pic2-restaurant.jpg',
+			},
+			{
+				id: uuidv4(),
+				title: 'Restaurant Frontend — Cart Screen',
+				img: '/images/pic3-restaurant.jpg',
+			},
+		],
+		ProjectInfo: {
+			ClientHeading: 'About Project',
+			GithubUrl: 'https://github.com/Aquil777/Restaurant-Frontend',
+			CompanyInfo: [
+				{
+					id: uuidv4(),
+					title: 'Name',
+					details: 'Self Made Project',
+				},
+				{
+					id: uuidv4(),
+					title: 'Services',
+					details: 'Frontend Development / UI Design',
+				},
+				{
+					id: uuidv4(),
+					title: 'Platform',
+					details: 'Web',
+				},
+				{
+					id: uuidv4(),
+					title: 'Phone',
+					details: '877 937 188',
+				},
+			],
+			ObjectivesHeading: 'Objective',
+			ObjectivesDetails:
+				"Create a visually appealing and user-friendly interface for a restaurant website, ensuring it's easy to navigate and visually appealing.",
+			Technologies: [
+				{
+					title: 'Tools & Technologies',
+					techs: [
+						'Nextjs',
+						'Bootstrap',
+						'React',
+						'JavaScript',
+						'HTML',
+						'CSS',
+					],
+				},
+			],
+			ProjectDetailsHeading: 'Challenge',
+			ProjectDetails: [
+				{
+					id: uuidv4(),
+					details:
+						'Ensuring a seamless and performant user experience by leveraging Next.js for server-side rendering and static site generation, which significantly improved the initial load time and SEO for the restaurant menu.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						'Creating a highly responsive layout that maintains the visual elegance of a high-end restaurant across all screen sizes, using a combination of Bootstrap’s grid system and custom CSS for fine-tuned UI components.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						'Developing an intuitive food ordering flow and cart management system using React state hooks, ensuring that users can easily customize their orders and manage items without page reloads.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						'Optimizing high-resolution food imagery to provide a premium visual experience while maintaining fast performance and low bandwidth usage, essential for users browsing on mobile networks.',
+				},
+			],
+		},
+	},
+	{
+		id: 7,
+		title: 'Vibea — Music Streaming UI',
+		url: 'https://vibea.onrender.com/',
+		category: 'Web Application',
+		img: '/images/vibea-main.jpeg', // Certifica-te que a imagem existe
+		ProjectHeader: {
+			title: 'Vibea — Music Streaming UI',
+			publishDate: 'July 2025',
+			tags: 'Web Application / UI Design / Frontend',
+		},
+		ProjectImages: [
+			{
+				id: uuidv4(),
+				title: 'Vibea — Home Screen',
+				img: '/images/vibea-home.jpg',
+			},
+			{
+				id: uuidv4(),
+				title: 'Vibea — Player View',
+				img: '/images/vibea-player.jpg',
+			},
+			{
+				id: uuidv4(),
+				title: 'Vibea — Library & Playlists',
+				img: '/images/vibea-library.jpg',
+			},
+		],
+		ProjectInfo: {
+			ClientHeading: 'About Project',
+			GithubUrl: 'https://github.com/Aquil777/Vibea',
+			CompanyInfo: [
+				{
+					id: uuidv4(),
+					title: 'Name',
+					details: 'Personal Project',
+				},
+				{
+					id: uuidv4(),
+					title: 'Services',
+					details: 'Frontend Development / UI Design',
+				},
+				{
+					id: uuidv4(),
+					title: 'Platform',
+					details: 'Web',
+				},
+				{
+					id: uuidv4(),
+					title: 'Phone',
+					details: '877 937 188',
+				},
+			],
+			ObjectivesHeading: 'Objective',
+			ObjectivesDetails:
+				"Develop a modern, high-performance music player interface for Android that prioritizes album art aesthetics and intuitive navigation, providing a seamless 'vibe' for users to discover and play their favorite tracks.",
+			Technologies: [
+				{
+					title: 'Tools & Technologies',
+					techs: [
+						'Nextjs',
+						'Tailwind CSS',
+						'React',
+						'TypeScript',
+						'HTML',
+					],
+				},
+			],
+			ProjectDetailsHeading: 'Challenge',
+			ProjectDetails: [
+                {
+                    id: uuidv4(),
+                    details:
+                        'Managing global audio state across the web application to ensure smooth, uninterrupted music playback while the user navigates between different routes, library views, and playlists.',
+                },
+                {
+                    id: uuidv4(),
+                    details:
+                        'Designing a dynamic interface that analyzes the current track’s album art to extract dominant colors on the fly, applying them as CSS variables for an immersive and cohesive visual experience.',
+                },
+                {
+                    id: uuidv4(),
+                    details:
+                        'Handling HTML5 audio events and browser autoplay policies efficiently. This includes building custom controls for play/pause logic, precise progress bar tracking, and volume management.',
+                },
+                {
+                    id: uuidv4(),
+                    details:
+                        'Creating a fully responsive web layout that adapts seamlessly from desktop monitors to mobile screens, featuring a persistent mini-player that transitions smoothly into a detailed, full-screen playback view.',
+                },
+            ],
+		},
+	},
+	{
+		id: 8,
 		title: 'Coming Soon',
 		url: '#',
 		category: 'Mobile Application',
@@ -517,22 +661,23 @@ export const projectsData = [
 		ProjectImages: [
 			{
 				id: uuidv4(),
-				title: 'WeTalk Social Application',
+				title: 'Coming Soon',
 				img: '/images/coming-soon.jpg',
 			},
 			{
 				id: uuidv4(),
-				title: 'WeTalk Social Application',
+				title: 'Coming Soon',
 				img: '/images/coming-soon.jpg',
 			},
 			{
 				id: uuidv4(),
-				title: 'WeTalk Social Application',
+				title: 'Coming Soon',
 				img: '/images/coming-soon.jpg',
 			},
 		],
 		ProjectInfo: {
 			ClientHeading: 'About Client',
+			GithubUrl: null,
 			CompanyInfo: [
 				{
 					id: uuidv4(),
@@ -556,73 +701,20 @@ export const projectsData = [
 				},
 			],
 			ObjectivesHeading: 'Objective',
-			ObjectivesDetails:
-				'No info yet',
+			ObjectivesDetails: 'No info yet',
 			Technologies: [
 				{
 					title: 'Tools & Technologies',
-					techs: [
-						'Python',
-					],
+					techs: ['Python'],
 				},
 			],
 			ProjectDetailsHeading: 'Challenge',
 			ProjectDetails: [
 				{
 					id: uuidv4(),
-					details:
-						'No info yet',
-				},
-				{
-					id: uuidv4(),
-					details:
-						'',
-				},
-				{
-					id: uuidv4(),
-					details:
-						'',
-				},
-				{
-					id: uuidv4(),
-					details:
-						'',
+					details: 'No info yet',
 				},
 			],
-			/* SocialSharingHeading: 'Share This', */
-			// SocialSharing: [
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Twitter',
-			// 		icon: <FiTwitter />,
-			// 		url: 'https://twitter.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Instagram',
-			// 		icon: <FiInstagram />,
-			// 		url: 'https://instagram.com/realstoman',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Facebook',
-			// 		icon: <FiFacebook />,
-			// 		url: 'https://facebook.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'LinkedIn',
-			// 		icon: <FiLinkedin />,
-			// 		url: 'https://linkedin.com/',
-			// 	},
-			// 	{
-			// 		id: uuidv4(),
-			// 		name: 'Youtube',
-			// 		icon: <FiYoutube />,
-			// 		url: 'https://www.youtube.com/c/realstoman',
-			// 	},
-			// ],
 		},
 	},
-	
 ];
