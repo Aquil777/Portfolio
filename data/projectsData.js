@@ -559,7 +559,7 @@ export const projectsData = [
 		title: 'Vibea — Music Streaming UI',
 		url: 'https://vibea.onrender.com/',
 		category: 'Web Application',
-		img: '/images/vibea-main.jpeg', // Certifica-te que a imagem existe
+		img: '/images/vibea-main.png', // Certifica-te que a imagem existe
 		ProjectHeader: {
 			title: 'Vibea — Music Streaming UI',
 			publishDate: 'July 2025',
@@ -569,17 +569,17 @@ export const projectsData = [
 			{
 				id: uuidv4(),
 				title: 'Vibea — Home Screen',
-				img: '/images/vibea-home.jpg',
+				img: '/images/vibea-main.png',
 			},
 			{
 				id: uuidv4(),
 				title: 'Vibea — Player View',
-				img: '/images/vibea-player.jpg',
+				img: '/images/vibea-home.png',
 			},
 			{
 				id: uuidv4(),
 				title: 'Vibea — Library & Playlists',
-				img: '/images/vibea-library.jpg',
+				img: '/images/vibea-detail.png',
 			},
 		],
 		ProjectInfo: {
@@ -647,8 +647,79 @@ export const projectsData = [
             ],
 		},
 	},
-	{
+		{
 		id: 8,
+		title: 'SQL Data Warehouse',
+		url: 'https://github.com/Aquil777/sql-data-warehouse-project',
+		category: 'Data Engineering',
+		img: '/images/data_model.png',
+		ProjectHeader: {
+			title: 'SQL Data Warehouse',
+			publishDate: 'Oct 2026',
+			tags: 'SQL Server / ETL / Data Modelling / Analytics',
+		},
+		ProjectImages: [
+			{
+				id: uuidv4(),
+				title: 'Data Warehouse — Architecture',
+				img: '/images/data_model.png',
+			},
+			{
+				id: uuidv4(),
+				title: 'Data Warehouse — Star Schema',
+				img: '/images/data_flow.png',
+			},
+			{
+				id: uuidv4(),
+				title: 'Data Warehouse — Analytics',
+				img: '/images/data_integration.png',
+			},
+		],
+		ProjectInfo: {
+			ClientHeading: 'About Project',
+			GithubUrl: 'https://github.com/Aquil777/sql-data-warehouse-project',
+			CompanyInfo: [
+				{ id: uuidv4(), title: 'Name', details: 'Personal Project' },
+				{ id: uuidv4(), title: 'Services', details: 'Data Engineering / Analytics' },
+				{ id: uuidv4(), title: 'Platform', details: 'SQL Server' },
+				{ id: uuidv4(), title: 'Phone', details: '877 937 188' },
+			],
+			ObjectivesHeading: 'Objective',
+			ObjectivesDetails:
+				'Build a modern data warehouse in SQL Server that integrates CRM and ERP sales data into an analysis-ready model.',
+			Technologies: [
+				{
+					title: 'Tools & Technologies',
+					techs: ['SQL Server', 'T-SQL', 'ETL', 'Star Schema'],
+				},
+			],
+			ProjectDetailsHeading: 'Challenge',
+			ProjectDetails: [
+				{
+					id: uuidv4(),
+					details:
+						'Organising the pipeline into Bronze, Silver and Gold layers, with stored procedures that load six CSV files from CRM and ERP sources using BULK INSERT.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						'Cleaning and standardising the data: removing duplicate customers, fixing invalid dates and sales values, and normalising codes for gender, marital status, country and product line.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						'Modelling a star schema with customer and product dimensions and a sales fact view, using surrogate keys to connect them.',
+				},
+				{
+					id: uuidv4(),
+					details:
+						'Analysing sales with window functions and CTEs: trends over time, running totals, year-over-year performance, rankings and customer segmentation.',
+				},
+			],
+		},
+	},
+	{
+		id: 9,
 		title: 'Coming Soon',
 		url: '#',
 		category: 'Mobile Application',
