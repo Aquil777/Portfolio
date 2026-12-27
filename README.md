@@ -4,7 +4,7 @@ A simple portfolio starter theme built with Next.js, React and Tailwind CSS.
 
 ## Demo URL
 
-[https://portfolioakil.onrender.com/en](https://portfolioakil.onrender.com/en)
+[https://portfolioakil.netlify.app/projects](https://portfolioakil.netlify.app/)
 
 ## Features
 
