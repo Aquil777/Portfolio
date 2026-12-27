@@ -13,15 +13,14 @@
     "framer-motion": "^15.0.3",
     "i18next": "^24.2.3",
     "next": "^16.5.3",
-    "next-auth": "^4.24.11",
     "next-i18next": "^15.4.2",
-    "nodemailer": "^6.10.0",
     "react": "^19.3.1",
     "react-countup": "^6.1.1",
     "react-dom": "^19.3.1",
     "react-google-recaptcha": "^3.1.0",
     "react-i18next": "^15.4.1",
     "react-icons": "^4.3.1",
+    "toastr-next": "^3.0.6",
     "uuid": "^8.3.2"
   },
   "devDependencies": {

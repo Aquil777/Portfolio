@@ -9,8 +9,8 @@ function AppBanner() {
 	const [cvLang, setCvLang] = useState('en');
 
 	const cvFiles = {
-		en: 'https://drive.google.com/file/d/1UgsVl75rVIM2trPqnjovJ8uv6QWjJjDR/view?usp=drive_link',
-		pt: 'https://drive.google.com/file/d/1NlMlmCzGodhooDNfvDnO6_NEmqrO1L9O/view?usp=drive_link',
+		en: 'cv/CV 2026 - AKIL',
+		pt: '/cv/CV 2026 - AKIL',
 	};
 
 	// Texto do botão com base no idioma

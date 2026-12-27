@@ -1,4 +1,5 @@
 import '../styles/globals.css';
+import 'toastr-next/style';
 import { AnimatePresence } from 'framer-motion';
 import DefaultLayout from '../components/layout/DefaultLayout';
 import UseScrollToTop from '../hooks/useScrollToTop';

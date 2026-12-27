@@ -1,51 +1,49 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import Button from '../reusable/Button';
 import FormInput from '../reusable/FormInput';
-import emailjs from 'emailjs-com'; // Importa o EmailJS
-import ReCAPTCHA from 'react-google-recaptcha'; // Importe o ReCAPTCHA
+import emailjs from 'emailjs-com';
+import ReCAPTCHA from 'react-google-recaptcha';
+import { toastr } from 'toastr-next';
 
 const ContactForm = () => {
-  const [statusMessage, setStatusMessage] = useState('');
   const [loading, setLoading] = useState(false);
-  const [recaptchaValue, setRecaptchaValue] = useState(null); // Adicione o estado para armazenar o valor do reCAPTCHA
+  const [recaptchaValue, setRecaptchaValue] = useState(null);
+  const recaptchaRef = useRef(null);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true);
+    if (loading) return;
 
-    // Verifique se o valor do reCAPTCHA foi preenchido
     if (!recaptchaValue) {
-      setStatusMessage('Complete the reCAPTCHA, please.');
-      setLoading(false);
+      toastr.warning('Complete the reCAPTCHA, please.');
       return;
     }
 
+    const form = e.target;
     const formData = {
-      name: e.target.name.value,
-      email: e.target.email.value,
-      subject: e.target.subject.value,
-      message: e.target.message.value,
-      'g-recaptcha-response': recaptchaValue, // Adicione o valor do reCAPTCHA aqui
+      name: form.name.value,
+      email: form.email.value,
+      subject: form.subject.value,
+      message: form.message.value,
+      'g-recaptcha-response': recaptchaValue,
     };
 
+    setLoading(true);
     try {
-      // Envia os dados para o EmailJS
-      const response = await emailjs.send(
-        process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID, 
-        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,  
+      await emailjs.send(
+        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
+        process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
         formData,
-        process.env.NEXT_PUBLIC_EMAILJS_USER_ID      
+        process.env.NEXT_PUBLIC_EMAILJS_USER_ID
       );
-
-      if (response.status === 200) {
-        setStatusMessage('Mensagem enviada com sucesso!');
-      } else {
-        setStatusMessage('Falha ao enviar a mensagem.');
-      }
+      toastr.success('Message sent successfully!');
+      form.reset();
     } catch (error) {
-      console.error('Erro ao enviar o formulário:', error);
-      setStatusMessage('Erro inesperado. Tente novamente mais tarde.');
+      console.error('Erro EmailJS:', error.status, error.text);
+      toastr.error('Could not send the message. Please try again later.');
     } finally {
+      recaptchaRef.current?.reset();
+      setRecaptchaValue(null);
       setLoading(false);
     }
   };
@@ -109,8 +107,9 @@ const ContactForm = () => {
           {/* ReCAPTCHA widget */}
           <div className="mt-6">
             <ReCAPTCHA
-              sitekey= {process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY}  // Substitua pela sua chave pública do reCAPTCHA
-              onChange={(value) => setRecaptchaValue(value)} // Armazena o valor do reCAPTCHA
+              ref={recaptchaRef}
+              sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY}
+              onChange={(value) => setRecaptchaValue(value)}
             />
           </div>
 
@@ -119,8 +118,6 @@ const ContactForm = () => {
               <Button title="Send Message" type="submit" aria-label="Send Message" />
             </span>
           </div>
-          
-          {statusMessage && <p>{statusMessage}</p>}
         </form>
       </div>
     </div>
